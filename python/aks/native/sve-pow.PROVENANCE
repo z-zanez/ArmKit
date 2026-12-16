@@ -1,0 +1,22 @@
+Arm optimized-routines
+Commit: 20859d3fd9e797dde592c489c8ef7d383f778620
+https://github.com/ARM-software/optimized-routines/tree/20859d3fd9e797dde592c489c8ef7d383f778620
+
+Derived from math/aarch64/sve/sv_powf_inline.h,
+math/aarch64/sve/powf.c, and math/aarch64/v_powf_data.c.
+Copyright (c) 2023-2026, Arm Limited.
+SPDX-License-Identifier: MIT OR Apache-2.0 WITH LLVM-exception
+
+ArmKit combines the table and inline extended-precision core into one
+self-contained native helper. A single active positive finite lane with a
+finite exponent uses a scalar form of the same tables and extended-precision
+polynomials. Other positive finite lanes use the vector core, skipping an
+FP64 half when its unpacked active predicate is empty. With at most 32 FP32
+lanes, sparse predicates spanning both halves are compacted into a single
+FP64 evaluation and restored by their original lane ranks. Sparse evaluation
+uses separate SVE-ABI functions, while the dense path retains its dual core;
+zero/non-finite cases use a scalar special-case routine, and negative finite
+bases use system powf. The helper uses the SVE vector procedure-call ABI for
+LLVM kernels and is compiled into each artifact; no external vector math
+library is required at deployment. The original scalar IR power path uses
+system powf/pow. Accuracy and special-value tests use round-to-nearest.

@@ -1,0 +1,532 @@
+{
+  "digest": "b721fb531f7edf81e206bd5c5eb73155262d7e5fde8144863eaa05244ab46bce",
+  "kernel": {
+    "name": "legacy_regions",
+    "nodes": [
+      {
+        "args": [],
+        "attrs": {
+          "name": "flag"
+        },
+        "op": "input",
+        "type": {
+          "dtype": "bool",
+          "shape": []
+        }
+      },
+      {
+        "args": [],
+        "attrs": {
+          "value": 3
+        },
+        "op": "constant",
+        "type": {
+          "dtype": "i32",
+          "shape": []
+        }
+      },
+      {
+        "args": [],
+        "attrs": {
+          "name": "x"
+        },
+        "op": "input",
+        "type": {
+          "dtype": "i32",
+          "shape": [
+            3
+          ]
+        }
+      },
+      {
+        "args": [],
+        "attrs": {
+          "value": 1
+        },
+        "op": "constant",
+        "type": {
+          "dtype": "i32",
+          "shape": []
+        }
+      },
+      {
+        "args": [
+          2,
+          3
+        ],
+        "attrs": {},
+        "op": "add",
+        "type": {
+          "dtype": "i32",
+          "shape": [
+            3
+          ]
+        }
+      },
+      {
+        "args": [
+          1,
+          2,
+          4
+        ],
+        "attrs": {
+          "body": "{\"name\":\"loop_body\",\"nodes\":[{\"args\":[],\"attrs\":{\"name\":\"state_1\"},\"op\":\"input\",\"type\":{\"dtype\":\"i32\",\"shape\":[3]}},{\"args\":[],\"attrs\":{\"name\":\"state_0\"},\"op\":\"input\",\"type\":{\"dtype\":\"i32\",\"shape\":[3]}},{\"args\":[],\"attrs\":{\"value\":1},\"op\":\"constant\",\"type\":{\"dtype\":\"i32\",\"shape\":[]}},{\"args\":[1,2],\"attrs\":{},\"op\":\"add\",\"type\":{\"dtype\":\"i32\",\"shape\":[3]}}],\"outputs\":[0,3],\"version\":1}",
+          "output_index": 0,
+          "state_count": 2
+        },
+        "op": "loop_result",
+        "type": {
+          "dtype": "i32",
+          "shape": [
+            3
+          ]
+        }
+      },
+      {
+        "args": [
+          1,
+          2,
+          4
+        ],
+        "attrs": {
+          "body": "{\"name\":\"loop_body\",\"nodes\":[{\"args\":[],\"attrs\":{\"name\":\"state_1\"},\"op\":\"input\",\"type\":{\"dtype\":\"i32\",\"shape\":[3]}},{\"args\":[],\"attrs\":{\"name\":\"state_0\"},\"op\":\"input\",\"type\":{\"dtype\":\"i32\",\"shape\":[3]}},{\"args\":[],\"attrs\":{\"value\":1},\"op\":\"constant\",\"type\":{\"dtype\":\"i32\",\"shape\":[]}},{\"args\":[1,2],\"attrs\":{},\"op\":\"add\",\"type\":{\"dtype\":\"i32\",\"shape\":[3]}}],\"outputs\":[0,3],\"version\":1}",
+          "output_index": 1,
+          "state_count": 2
+        },
+        "op": "loop_result",
+        "type": {
+          "dtype": "i32",
+          "shape": [
+            3
+          ]
+        }
+      },
+      {
+        "args": [
+          0,
+          5,
+          6
+        ],
+        "attrs": {
+          "false_body": "{\"name\":\"false_body\",\"nodes\":[{\"args\":[],\"attrs\":{\"name\":\"capture_0\"},\"op\":\"input\",\"type\":{\"dtype\":\"i32\",\"shape\":[3]}},{\"args\":[],\"attrs\":{\"name\":\"capture_1\"},\"op\":\"input\",\"type\":{\"dtype\":\"i32\",\"shape\":[3]}},{\"args\":[0,1],\"attrs\":{},\"op\":\"sub\",\"type\":{\"dtype\":\"i32\",\"shape\":[3]}}],\"outputs\":[2],\"version\":1}",
+          "output_index": 0,
+          "true_body": "{\"name\":\"true_body\",\"nodes\":[{\"args\":[],\"attrs\":{\"name\":\"capture_0\"},\"op\":\"input\",\"type\":{\"dtype\":\"i32\",\"shape\":[3]}},{\"args\":[],\"attrs\":{\"name\":\"capture_1\"},\"op\":\"input\",\"type\":{\"dtype\":\"i32\",\"shape\":[3]}},{\"args\":[0,1],\"attrs\":{},\"op\":\"add\",\"type\":{\"dtype\":\"i32\",\"shape\":[3]}}],\"outputs\":[2],\"version\":1}"
+        },
+        "op": "conditional_result",
+        "type": {
+          "dtype": "i32",
+          "shape": [
+            3
+          ]
+        }
+      }
+    ],
+    "outputs": [
+      7
+    ],
+    "source_map": {
+      "locations": [
+        {
+          "column": 1,
+          "filename": "/legacy/example.py",
+          "function": "legacy_regions",
+          "line": 7,
+          "text": "return loop_result"
+        }
+      ],
+      "nodes": [
+        {
+          "index": 0,
+          "source": {
+            "locations": [
+              {
+                "column": 1,
+                "filename": "/legacy/example.py",
+                "function": "legacy_regions",
+                "line": 7,
+                "text": "return loop_result"
+              }
+            ],
+            "regions": {}
+          }
+        },
+        {
+          "index": 1,
+          "source": {
+            "locations": [
+              {
+                "column": 1,
+                "filename": "/legacy/example.py",
+                "function": "legacy_regions",
+                "line": 7,
+                "text": "return loop_result"
+              }
+            ],
+            "regions": {}
+          }
+        },
+        {
+          "index": 2,
+          "source": {
+            "locations": [
+              {
+                "column": 1,
+                "filename": "/legacy/example.py",
+                "function": "legacy_regions",
+                "line": 7,
+                "text": "return loop_result"
+              }
+            ],
+            "regions": {}
+          }
+        },
+        {
+          "index": 3,
+          "source": {
+            "locations": [
+              {
+                "column": 1,
+                "filename": "/legacy/example.py",
+                "function": "legacy_regions",
+                "line": 7,
+                "text": "return loop_result"
+              }
+            ],
+            "regions": {}
+          }
+        },
+        {
+          "index": 4,
+          "source": {
+            "locations": [
+              {
+                "column": 1,
+                "filename": "/legacy/example.py",
+                "function": "legacy_regions",
+                "line": 7,
+                "text": "return loop_result"
+              }
+            ],
+            "regions": {}
+          }
+        },
+        {
+          "index": 5,
+          "source": {
+            "locations": [
+              {
+                "column": 1,
+                "filename": "/legacy/example.py",
+                "function": "legacy_regions",
+                "line": 7,
+                "text": "return loop_result"
+              }
+            ],
+            "regions": {
+              "body": {
+                "locations": [
+                  {
+                    "column": 1,
+                    "filename": "/legacy/example.py",
+                    "function": "legacy_regions",
+                    "line": 7,
+                    "text": "return loop_result"
+                  }
+                ],
+                "nodes": [
+                  {
+                    "index": 0,
+                    "source": {
+                      "locations": [
+                        {
+                          "column": 1,
+                          "filename": "/legacy/example.py",
+                          "function": "legacy_regions",
+                          "line": 7,
+                          "text": "return loop_result"
+                        }
+                      ],
+                      "regions": {}
+                    }
+                  },
+                  {
+                    "index": 1,
+                    "source": {
+                      "locations": [
+                        {
+                          "column": 1,
+                          "filename": "/legacy/example.py",
+                          "function": "legacy_regions",
+                          "line": 7,
+                          "text": "return loop_result"
+                        }
+                      ],
+                      "regions": {}
+                    }
+                  },
+                  {
+                    "index": 2,
+                    "source": {
+                      "locations": [
+                        {
+                          "column": 1,
+                          "filename": "/legacy/example.py",
+                          "function": "legacy_regions",
+                          "line": 7,
+                          "text": "return loop_result"
+                        }
+                      ],
+                      "regions": {}
+                    }
+                  },
+                  {
+                    "index": 3,
+                    "source": {
+                      "locations": [
+                        {
+                          "column": 1,
+                          "filename": "/legacy/example.py",
+                          "function": "legacy_regions",
+                          "line": 7,
+                          "text": "return loop_result"
+                        }
+                      ],
+                      "regions": {}
+                    }
+                  }
+                ],
+                "version": 1
+              }
+            }
+          }
+        },
+        {
+          "index": 6,
+          "source": {
+            "locations": [
+              {
+                "column": 1,
+                "filename": "/legacy/example.py",
+                "function": "legacy_regions",
+                "line": 7,
+                "text": "return loop_result"
+              }
+            ],
+            "regions": {
+              "body": {
+                "locations": [
+                  {
+                    "column": 1,
+                    "filename": "/legacy/example.py",
+                    "function": "legacy_regions",
+                    "line": 7,
+                    "text": "return loop_result"
+                  }
+                ],
+                "nodes": [
+                  {
+                    "index": 0,
+                    "source": {
+                      "locations": [
+                        {
+                          "column": 1,
+                          "filename": "/legacy/example.py",
+                          "function": "legacy_regions",
+                          "line": 7,
+                          "text": "return loop_result"
+                        }
+                      ],
+                      "regions": {}
+                    }
+                  },
+                  {
+                    "index": 1,
+                    "source": {
+                      "locations": [
+                        {
+                          "column": 1,
+                          "filename": "/legacy/example.py",
+                          "function": "legacy_regions",
+                          "line": 7,
+                          "text": "return loop_result"
+                        }
+                      ],
+                      "regions": {}
+                    }
+                  },
+                  {
+                    "index": 2,
+                    "source": {
+                      "locations": [
+                        {
+                          "column": 1,
+                          "filename": "/legacy/example.py",
+                          "function": "legacy_regions",
+                          "line": 7,
+                          "text": "return loop_result"
+                        }
+                      ],
+                      "regions": {}
+                    }
+                  },
+                  {
+                    "index": 3,
+                    "source": {
+                      "locations": [
+                        {
+                          "column": 1,
+                          "filename": "/legacy/example.py",
+                          "function": "legacy_regions",
+                          "line": 7,
+                          "text": "return loop_result"
+                        }
+                      ],
+                      "regions": {}
+                    }
+                  }
+                ],
+                "version": 1
+              }
+            }
+          }
+        },
+        {
+          "index": 7,
+          "source": {
+            "locations": [
+              {
+                "column": 1,
+                "filename": "/legacy/example.py",
+                "function": "legacy_regions",
+                "line": 7,
+                "text": "return loop_result"
+              }
+            ],
+            "regions": {
+              "false_body": {
+                "locations": [
+                  {
+                    "column": 1,
+                    "filename": "/legacy/example.py",
+                    "function": "legacy_regions",
+                    "line": 7,
+                    "text": "return loop_result"
+                  }
+                ],
+                "nodes": [
+                  {
+                    "index": 0,
+                    "source": {
+                      "locations": [
+                        {
+                          "column": 1,
+                          "filename": "/legacy/example.py",
+                          "function": "legacy_regions",
+                          "line": 7,
+                          "text": "return loop_result"
+                        }
+                      ],
+                      "regions": {}
+                    }
+                  },
+                  {
+                    "index": 1,
+                    "source": {
+                      "locations": [
+                        {
+                          "column": 1,
+                          "filename": "/legacy/example.py",
+                          "function": "legacy_regions",
+                          "line": 7,
+                          "text": "return loop_result"
+                        }
+                      ],
+                      "regions": {}
+                    }
+                  },
+                  {
+                    "index": 2,
+                    "source": {
+                      "locations": [
+                        {
+                          "column": 1,
+                          "filename": "/legacy/example.py",
+                          "function": "legacy_regions",
+                          "line": 7,
+                          "text": "return loop_result"
+                        }
+                      ],
+                      "regions": {}
+                    }
+                  }
+                ],
+                "version": 1
+              },
+              "true_body": {
+                "locations": [
+                  {
+                    "column": 1,
+                    "filename": "/legacy/example.py",
+                    "function": "legacy_regions",
+                    "line": 7,
+                    "text": "return loop_result"
+                  }
+                ],
+                "nodes": [
+                  {
+                    "index": 0,
+                    "source": {
+                      "locations": [
+                        {
+                          "column": 1,
+                          "filename": "/legacy/example.py",
+                          "function": "legacy_regions",
+                          "line": 7,
+                          "text": "return loop_result"
+                        }
+                      ],
+                      "regions": {}
+                    }
+                  },
+                  {
+                    "index": 1,
+                    "source": {
+                      "locations": [
+                        {
+                          "column": 1,
+                          "filename": "/legacy/example.py",
+                          "function": "legacy_regions",
+                          "line": 7,
+                          "text": "return loop_result"
+                        }
+                      ],
+                      "regions": {}
+                    }
+                  },
+                  {
+                    "index": 2,
+                    "source": {
+                      "locations": [
+                        {
+                          "column": 1,
+                          "filename": "/legacy/example.py",
+                          "function": "legacy_regions",
+                          "line": 7,
+                          "text": "return loop_result"
+                        }
+                      ],
+                      "regions": {}
+                    }
+                  }
+                ],
+                "version": 1
+              }
+            }
+          }
+        }
+      ],
+      "version": 1
+    },
+    "version": 1
+  }
+}

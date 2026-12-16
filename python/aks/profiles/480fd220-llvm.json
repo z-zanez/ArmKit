@@ -1,0 +1,353 @@
+{
+  "feature_version": "stage-resource-v2",
+  "packed_row_panels": {"i8": [0.01352, 10.48035, 0.0], "f16": [0.0, 4.18926, 0.0]},
+  "strict_bf16_row_panels": {
+    "us_per_task": 1.123313138182919,
+    "us_per_million_ops": 6.78894762359777,
+    "pair_error_us": 3.508149419413185,
+    "calibration": "typed-contraction-panels-20261123-a plus 257/385-row development panels; grouped leave-one-shape-out median absolute pair error"
+  },
+  "context": {
+    "midr": 1208996384,
+    "backend": "llvm",
+    "sve_bits": 512,
+    "sme_bits": 512,
+    "workers": 32,
+    "cache_bytes": 786432,
+    "compiler": {
+      "compiler": "/work_ssd/software/HPCKit/25.1.0.SPC001/compiler/bisheng/bin/clang-17",
+      "flags": [
+        "--gcc-toolchain=/work_ssd/software/HPCKit/25.1.0.SPC001/compiler/gcc"
+      ],
+      "sha256": "ef586d618e1f91952d63f9b52c05b531f33917472cfeb2fdc6a9321aa0b24bf1",
+      "triple": "aarch64-unknown-linux-gnu",
+      "version": "BiSheng Enterprise 4.2.0.2.B002 clang version 17.0.6 (2261d9fde4e0)\nTarget: aarch64-unknown-linux-gnu\nThread model: posix\nInstalledDir: /work_ssd/software/HPCKit/25.1.0.SPC001/compiler/bisheng/bin\n"
+    },
+    "placement": "die-local DDR operands/output; local HBM workspace",
+    "clock_ghz": 1.55
+  },
+  "ns_per_unit": {
+    "compute:matrix_bf16": 1.2678146744202963,
+    "compute:matrix_f32": 1.4106300839961845,
+    "compute:memory_issue": 0.0,
+    "compute:predicate": 0.0,
+    "compute:prepared_revisit_pressure": 0.15780563257727462,
+    "compute:scalar_control": 0.0,
+    "compute:stream": 0.0,
+    "compute:vector_alu": 0.0,
+    "compute:vector_convert": 8.094067980436288,
+    "compute:vector_special": 3.873254427642942,
+    "compute:za_other": 0.0,
+    "compute:za_read": 1.1742359902255561,
+    "compute:za_store": 3.9711135741139563,
+    "launch:call": 169372.0605822784,
+    "launch:waves": 7057.169190928309,
+    "prepare:memory_issue": 0.20620028220896205,
+    "prepare:predicate": 2.288476452869075,
+    "prepare:scalar_control": 0.0,
+    "prepare:vector_alu": 0.0,
+    "prepare:vector_convert": 0.0,
+    "prepare:vector_special": 0.7648890880138987
+  },
+  "bounded_work_fraction": 0.0,
+  "cache_capacity_fraction": 0.8,
+  "pairwise_log_error": 0.13333660375240555,
+  "coverage": {
+    "owner_prepared": true,
+    "source_matrix_expressions": [
+      2,
+      2
+    ],
+    "matrix_work": [
+      76800.0,
+      61440000.0
+    ],
+    "ratios": {
+      "compute:vector_special": [
+        0.0700390625,
+        0.909375
+      ],
+      "prepare:memory_issue": [
+        0.0,
+        0.7
+      ]
+    },
+    "execution_paths": [
+      {
+        "matrix_kinds": [
+          "matrix_bf16"
+        ],
+        "stage_roles": [
+          "compute",
+          "prepare"
+        ],
+        "owner_prepared": true
+      },
+      {
+        "matrix_kinds": [
+          "matrix_f32"
+        ],
+        "stage_roles": [
+          "compute",
+          "prepare"
+        ],
+        "owner_prepared": true
+      },
+      {
+        "matrix_kinds": [
+          "matrix_f32"
+        ],
+        "stage_roles": [
+          "compute"
+        ],
+        "owner_prepared": false
+      },
+      {
+        "matrix_kinds": [
+          "matrix_bf16"
+        ],
+        "stage_roles": [
+          "compute"
+        ],
+        "owner_prepared": false
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "execution_digest": "a3720fa00d90287dba2b0bfcbe074d5d3c771d7946243da0d00fb8590c5ac0a6",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-bf16-1120/report.json"
+    },
+    {
+      "execution_digest": "76e13182659158b2a0f806d033a640301aabd9a0916c2e83eb3c9dff78b825e2",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-bf16-1600/report.json"
+    },
+    {
+      "execution_digest": "cce2fb474c03f635ed53d44724f6aaf8511fad28cf8a5474fbec2ff810547b0e",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-bf16-800/report.json"
+    },
+    {
+      "execution_digest": "34e93ad8c2125998479e7d2d6e1bb39763f2af8080c49f67b26fa673136976c9",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-f32-1440/report.json"
+    },
+    {
+      "execution_digest": "136792c9b31438449715d9686662f75c5c095cecb7896927e45c2af968a99549",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-f32-480/report.json"
+    },
+    {
+      "execution_digest": "27f4763305e05ad73c1d365bdde1729e7d8110b94665b0b4f783b16c751d6eee",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/attention-cost-20261115/probe-bf16-128-128/report.json"
+    },
+    {
+      "execution_digest": "fc8eb7dd47c3e8d21fa53bc5102ed50f97250ad016a911e2e919ab29cfeefc6b",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/attention-cost-20261115/probe-bf16-32-1280/report.json"
+    },
+    {
+      "execution_digest": "d6aecf18972ceb5b134d46c1c1ff18b43dfa9e7a8b1c7ea4e3ee53df1b5346e6",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/attention-cost-20261115/probe-f32-160-320/report.json"
+    },
+    {
+      "execution_digest": "6e21b9affbace633fd6ddd51d7110c7402c4e97f364456903a4c27e4dc3836f9",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-bf16-1280/report.json"
+    },
+    {
+      "execution_digest": "248d46494fcf2a1dd5546a0b6ff77e051534454acaecf4a327395dfba0291e97",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-bf16-960/report.json"
+    },
+    {
+      "execution_digest": "c3df6cc4c9cfd32f08f71bf1d505794c8aa2084b6f0c9217371c4d7a0a3e5f01",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-f32-160/report.json"
+    },
+    {
+      "execution_digest": "49159650b1cd61e0ad085dac118e459ed9a083075749338213edac223207ce55",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-f32-640/report.json"
+    },
+    {
+      "execution_digest": "38fd79cfb344ad55d24605ebb8966892623659d8960bd8b5893e9f424cbd694b",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/attention-cost-20261115/probe-bf16-128-256/report.json"
+    },
+    {
+      "execution_digest": "dfafeabbc7252fd2c5811704331189a402993b0b87121b9bd09426876e531a43",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/attention-cost-20261115/probe-bf16-320-160/report.json"
+    },
+    {
+      "execution_digest": "bef5b7283889f01cccc933dbb028875b3a708fdc44e49837b112e319f33d4d2a",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/attention-cost-20261115/probe-f32-256-128/report.json"
+    },
+    {
+      "execution_digest": "147292ff2fff6bd6eeeedaa2565cea1c9d4620689531a8372a09b8e8d421d25c",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-bf16-1440/report.json"
+    },
+    {
+      "execution_digest": "900a784ea03ecca95e65ae3b367e72e2c2a4992ac66046dabd989b2ee7224d2e",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-bf16-480/report.json"
+    },
+    {
+      "execution_digest": "095ea16ef4f3e3c7fea162eb5ca7a3479c45dd5ee4ee6b766a489132bcb27a8e",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-f32-1120/report.json"
+    },
+    {
+      "execution_digest": "60fbc1faa2b6dc0d12ae28f188cc6c3ce87cd049884e84c71c72c9c75cc7ef18",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-f32-1600/report.json"
+    },
+    {
+      "execution_digest": "e4d6839b5ff97ba0873813af010210a1e3267591c6135f5a6f1646842273c191",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-f32-800/report.json"
+    },
+    {
+      "execution_digest": "50b518930f0c9ccbf23eb4683605b2b9b0b6c68e5f01dff1c044e0db335a1670",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/attention-cost-20261115/probe-bf16-160-320/report.json"
+    },
+    {
+      "execution_digest": "b8e4ae0e7dd81224182281e74de7976e38ec03f223e2c8366d38105d2f0b02ad",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/attention-cost-20261115/probe-f32-128-128/report.json"
+    },
+    {
+      "execution_digest": "21133fd7c6b4d7899dbdcb85d554a1b11fc1905bc9d63bfa919d2c2eca532a06",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/attention-cost-20261115/probe-f32-32-1280/report.json"
+    },
+    {
+      "execution_digest": "e7fd0b990ca91176ab0b4d6e99e6bc638929157c264b8f4c0ff24edb60909ad8",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-bf16-160/report.json"
+    },
+    {
+      "execution_digest": "9c78536a8adcc3f3d570613c4c31e35163562dafaf733e7ccb91608ee3e3e1c9",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-bf16-640/report.json"
+    },
+    {
+      "execution_digest": "be09c7cf13c945cefa2c2a2190e8f1bd3de97099efb4d5179b42a2a04512fe13",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-f32-1280/report.json"
+    },
+    {
+      "execution_digest": "c2273156df306dca46b30d3f87bbbce88dcdb7fad5220180b5321a68a9441764",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-f32-320/report.json"
+    },
+    {
+      "execution_digest": "589183d5c3eb7635e200bb820e400a73c5cb996640109e07ea72c05f957294ee",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/three-way-refresh-20261115/attention-f32-960/report.json"
+    },
+    {
+      "execution_digest": "53a459f513b1fccfd926299c6b8df0cc3fd0c26729aad392d3df0fe7554278bc",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/attention-cost-20261115/probe-bf16-256-128/report.json"
+    },
+    {
+      "execution_digest": "e0bd372e1e7b35659d07d4e67ef34e69777b766ab4a2e0de06af54f3e07cc31b",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/attention-cost-20261115/probe-f32-128-256/report.json"
+    },
+    {
+      "execution_digest": "e73c394fa959a7818a70a5c32299094bb1d99e0328a7c62f6bd9311f1f98eddb",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/attention-cost-20261115/probe-f32-320-160/report.json"
+    },
+    {
+      "execution_digest": "b743e4a0b2e2faffdbe03c57ce6446c379d49808e0a61ed147ea0dbe5623d7a6",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-bf16-1440/1/report.json"
+    },
+    {
+      "execution_digest": "19831a22dd5606c29f949d67ff82ca379c9b79666ef67ddd57f48d4703568900",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-bf16-1600/1/report.json"
+    },
+    {
+      "execution_digest": "8cc55406464f2ebcf6483f3a8ddb5804358a83fed0410f239dbc845fe81b5704",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-bf16-640/1/report.json"
+    },
+    {
+      "execution_digest": "f4a8cf98daa95ed47773434c4991abbae0e50f6e2439fe4cd54007c927c3e5ed",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-bf16-960/1/report.json"
+    },
+    {
+      "execution_digest": "3fabbf4e8cded2edb23e485c950738818d71210b11a4ef97273dbb4ee9b81730",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-f32-1440/1/report.json"
+    },
+    {
+      "execution_digest": "9442136d9db19c1b9453740aa5a805f174fff4969a354a122f347c221afacf2a",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-f32-1600/1/report.json"
+    },
+    {
+      "execution_digest": "b111e376a7dd24608ecc43c1eaf22ef239dd1f786a1af7018e0835c1a6d22b48",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-f32-640/1/report.json"
+    },
+    {
+      "execution_digest": "c87d763612231a04a4e7f53ceedac175e79d02a2d38259ef4991432b669d62dc",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-f32-960/1/report.json"
+    },
+    {
+      "execution_digest": "d4518908c9ecfa95535cddb0edcbbc02fb1622ff8c7691be509171e5ecc17d8b",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-bf16-1440/2/report.json"
+    },
+    {
+      "execution_digest": "8e49b4e5e8c601a38e183b90bc2670c628afae1ebd97b09131a3e279f1748002",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-bf16-1600/2/report.json"
+    },
+    {
+      "execution_digest": "a8c71d56560d53e58b24734a333b4bf40f06252698bf7ee00458d0d553226ce5",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-bf16-640/2/report.json"
+    },
+    {
+      "execution_digest": "e40031d89e1b0d25d9af1c69919322fc3f4c1ade34b3ce29e1483868573df3fb",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-bf16-960/2/report.json"
+    },
+    {
+      "execution_digest": "2e0e08138bf0f49c17b4c7854a6170e74085de73af378557bf981f12f5db68cd",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-f32-1440/2/report.json"
+    },
+    {
+      "execution_digest": "84e35e953c5f190192866685007bff6f2f2df4d398edff1bd5d8b55a298d7bb8",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-f32-1600/2/report.json"
+    },
+    {
+      "execution_digest": "cfb1a9e2fb6edab11af7bce4b06fd3807934b91f73a267c886ed1fcce1eb3a3a",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-f32-640/2/report.json"
+    },
+    {
+      "execution_digest": "211fb07fcd7bb8acd6509d3ea1b0c559eb070ce049ad347a312f31597c6b022e",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-f32-960/2/report.json"
+    },
+    {
+      "execution_digest": "0dd6255425706d59cc91fea092fa7d35981e6f3ae3ddfe744b5b7854555695cf",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-bf16-1440/3/report.json"
+    },
+    {
+      "execution_digest": "8be33de18a45892451c970823f18d0c6a824344bd58dfbfdfe8911a02101b66e",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-bf16-1600/3/report.json"
+    },
+    {
+      "execution_digest": "82ce82c543afb49772b3d26fe682706a80968a03e547c43f49438d078e24baa2",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-bf16-640/3/report.json"
+    },
+    {
+      "execution_digest": "df38d0460d161f10dbc30e7c871389b257a7d3f8e0033acaae69d814a1b7e834",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-bf16-960/3/report.json"
+    },
+    {
+      "execution_digest": "4a524be949163952be603ba509729842961ed1547675625566e519d7d2798d17",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-f32-1440/3/report.json"
+    },
+    {
+      "execution_digest": "4534c545a955c2f406633ca3c59492a8796c97a3f72513ae9d5ee15b01e2a11b",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-f32-1600/3/report.json"
+    },
+    {
+      "execution_digest": "1ec67aee75bd6778a8380e0863fbd18f68e852582c7f3a728ae30c84f1f7357f",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-f32-640/3/report.json"
+    },
+    {
+      "execution_digest": "3c097b9de1595b3c70d745f12cfacc4caf01c071b5d7d384ced605a4bbd3ecc6",
+      "report": "/home/share/zhouzheng/armv9-kernel-system/evidence/lx2-cost-planning-20261115/sample-f32-960/3/report.json"
+    }
+  ],
+  "validation": {
+    "method": "five-fold grouped cross-validation; model selection included",
+    "includes_independent_native_measurements": false,
+    "mean_abs_log_error": 0.07659773205671613,
+    "pairwise_error_quantile": 0.75,
+    "calibration_observations": 55
+  },
+  "interpretation": "nonnegative empirical stage costs; not hardware instruction latencies or formal bounds",
+  "exact_matrix_log_margin": 0.008273975099148647,
+  "switching_evidence": {
+    "rule": "three times 75th percentile within-run relative median absolute deviation",
+    "observations": 55,
+    "scope": "noise floor for previously qualified exact matrix/read class; not a prediction confidence interval",
+    "measurements_reused": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "feature_version": "stage-resource-v2",
+  "scope": "row_panels",
+  "packed_row_panels": {"i8": [0.0, 11.05717, 0.0], "f16": [0.0, 5.61843, 4.02376]},
+  "context": {
+    "midr": 1208996384,
+    "backend": "c",
+    "sve_bits": 512,
+    "sme_bits": 512,
+    "workers": 32,
+    "cache_bytes": 786432,
+    "compiler": {
+      "sha256": "ef586d618e1f91952d63f9b52c05b531f33917472cfeb2fdc6a9321aa0b24bf1",
+      "flags": ["--gcc-toolchain=/work_ssd/software/HPCKit/25.1.0.SPC001/compiler/gcc"],
+      "triple": "aarch64-unknown-linux-gnu"
+    }
+  },
+  "strict_bf16_row_panels": {
+    "us_per_task": 1.4227862222192817,
+    "us_per_million_ops": 6.465583331820696,
+    "pair_error_us": 3.3864279533402795
+  },
+  "ns_per_unit": {},
+  "pairwise_log_error": 0,
+  "evidence": ["2228483-2228486", "2228524-2228527", "2228616-2228619"]
+}

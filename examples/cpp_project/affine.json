@@ -1,0 +1,5 @@
+{
+  "arguments": {"x": {"shape": [4097], "dtype": "f32"}, "scale": 2.0},
+  "workers": 4,
+  "backend": "llvm"
+}

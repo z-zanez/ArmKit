@@ -1,0 +1,5 @@
+dlpack.h and dlpack.LICENSE are unmodified upstream DLPack v1.0 files.
+Source: https://github.com/dmlc/dlpack/tree/v1.0
+Header: https://raw.githubusercontent.com/dmlc/dlpack/v1.0/include/dlpack/dlpack.h
+License: https://raw.githubusercontent.com/dmlc/dlpack/v1.0/LICENSE
+Retrieved: 2026-09-25. The adapter dlpack_entry.cpp is independent project code.
